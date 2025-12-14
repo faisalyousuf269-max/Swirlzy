@@ -1,0 +1,1593 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Manrope:wght@200..800&family=Sekuya&display=swap');
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+@media screen and (max-width: 600px){
+    .main-container{
+    
+    height: 1350px;
+    background-color: #E5E9DE;
+    overflow: hidden;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-div{
+   width: 300px;
+   height: 70px;
+
+}
+
+.logo-div H1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+
+.menu-div{
+    width: 600px;
+    height: 70px;
+    display: flex;
+    margin-left: -50px;
+    display: none;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 20px;
+    font-size: x-large;
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.button-div1{
+    width: 150px;
+    height: 70px;
+    margin-right: 20px;
+}
+.button-div{
+    width: 90px;
+    height: 70px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  display: none;
+}
+
+.button-div h1{
+    padding-top: 13px;
+    margin-left: 12px;
+    color: yellow;
+}
+
+.hamburg{
+    width: 70px;
+    height: 50px;
+    display: block;
+}
+.ham-img{
+    width: 70px;
+    height: 50px; 
+}
+
+.second-container{
+     width: 350px;
+    height: 700px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    position: relative;
+}
+
+
+.first-div{
+    width: 800px;
+    height: 600px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F2BD62;
+    position: relative;
+}
+
+.cockies-img{
+      width: 300px;
+    height: 500px;
+    position: absolute;
+    left: 40px;
+    bottom: 50px;
+}
+
+.button-div2{
+    width: 130px;
+    height: 100px;
+
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  position: absolute;
+  right: 130px;
+  top: 270px;
+}
+
+.button-div2 h1{
+    margin-left: 10px;
+    margin-top: -7px;
+    font-size: 50px;
+    color: #F2BD62;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button-div2 p{
+     margin-left: 40px;
+    margin-top: 10px;
+    font-size: 20px;
+   color: #F2BD62;
+}
+
+.cookies-text-div{
+     width: 800px;
+     height: 150px;
+     position: absolute;
+     bottom: 0px;
+      border-radius: 40px;
+      display: flex;
+      justify-content: space-around;
+}
+
+.para1{
+    width: 180px;
+    height: 90px;
+    text-align: center;
+    font-weight: 600;
+   font-size: 17px;
+   margin-top: 30px;
+   margin-left: -190px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     padding-top: 20px;
+}
+.cookie-rat{
+    width: 130px;
+    height: 150px;
+    text-align: center;
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     margin-left: -340px;
+     margin-top: 30px;
+}
+
+
+.cookie-rat h1{
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 35px;
+     margin-top: 20px;
+}
+
+.cookie-icns{
+    width: 170px;
+    height: 100px;
+    margin-left: -290px;
+       margin-top: 30px;
+}
+
+.cookie{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+    display: none;
+}
+
+.cake{
+      width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border-radius: 10px;
+     border: 1px solid black;
+     display: none;
+}
+
+.second-div{
+    width: 400px;
+    height: 600px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #89BEE1;
+    position: relative;
+    display: none;
+}
+
+.second-div h1{
+  padding-left: 50px;
+  padding-top: 50px;
+   font-family: "Sekuya", system-ui;
+     font-size: 40px;
+     letter-spacing: 10px;
+}
+
+.second-div p{
+     padding-left: 50px;
+  padding-top: 0px;
+     font-family: "Manrope", sans-serif;
+     font-size: 25px;
+
+}
+
+.sec-img{
+    width: 300px;
+    height: 340px;
+    margin-left: 40px;
+    margin-top: 90px;
+  
+    
+ 
+}
+
+.chef-img{
+      width: 300px;
+    height: 230px;
+
+      
+}
+
+.third-container{
+      width: 350px;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    
+   
+}
+
+.top-5-picks{
+     width: 350px;
+    height: 500px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #fff;
+    position: absolute;
+    margin-top: -40px;
+    
+}
+
+
+.text5{
+    width: 290px;
+    height: 148px;
+    margin-top: 50px;
+    margin-left: 30px;
+    
+}
+
+.text5 h1{
+     color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+     text-align: center;
+     color: #000;
+}
+.menu-21{
+    width: 350px;
+    height: 250px;
+      border-radius: 40px;
+      margin-left: 0px;
+      
+     
+}
+.menu2{
+    width: 350px;
+    height: 100px;
+    display: flex;
+    margin-top: 10px;
+    gap: 20px;
+
+}
+
+.icon{
+    width: 70px;
+    height: 70px;
+}
+
+.pstry{
+     width: 70px;
+    height: 70px;
+}
+
+.txt{
+    width: 15px;
+    height: 30px;
+       font-family: "Manrope", sans-serif;
+       margin-top: 10px;
+       font-weight: 900;
+       font-size: 20px;
+}
+
+.txt2{
+    width: 140px;
+    height: 90px;
+    margin-left: 80px;
+    text-align: center;
+    font-size: larger;
+    align-content: center;
+    display: none;
+}
+.price{
+    width: 50px;
+    height: 90px;
+    margin-left: 40px;
+      font-family: "Alfa Slab One", serif;
+     font-size: 20px;
+     margin-top: 10px;
+    text-align: center;
+}
+
+.add{
+    width: 70px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: 10px;
+  background-color: #1F6146;
+  color: #F2BD62;
+}
+
+.add p{
+   font-size: 50px;
+   margin-left: 20px;
+   margin-top: -5px;
+}
+
+
+.menu3{
+    width: 300px;
+    height: 100px;
+    background-color: aliceblue;
+}
+
+
+.everyday-div{
+     width: 350px;
+    height: 500px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F09357;
+    position: relative;
+     right: -543px;
+     top: -90px;
+     display: none;
+  
+}
+
+.everyday-div h1{
+          
+    margin-left: 50px;
+     font-family: "Alfa Slab One", serif;
+     font-size: 50px;
+     padding-top: 60px;
+
+}
+
+.chef-img2{
+      width: 300px;
+    height: 230px;
+    margin-top: -30px;
+    margin-left: -20px;
+}
+.everyday-div p{
+    margin-left: 10px;
+    margin-top: -120px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+    text-align: center;
+    font-weight: 800;
+}
+}
+
+
+
+@media screen and (min-width: 600px) {
+    
+.main-container{
+     max-width: 1600px;
+    height: 1350px;
+    background-color: #E5E9DE;
+    overflow: hidden;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-div{
+   width: 300px;
+   height: 70px;
+
+}
+
+.logo-div H1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+
+
+.menu-div{
+    width: 600px;
+    height: 70px;
+    display: flex;
+    margin-left: -50px;
+    display: none;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 20px;
+    font-size: x-large;
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.button-div1{
+    width: 150px;
+    height: 70px;
+    margin-right: 20px;
+}
+.button-div{
+    width: 90px;
+    height: 70px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  display: none;
+}
+
+.button-div h1{
+    padding-top: 13px;
+    margin-left: 12px;
+    color: yellow;
+}
+
+.hamburg{
+    width: 70px;
+    height: 50px;
+    display: block;
+}
+.ham-img{
+    width: 70px;
+    height: 50px; 
+}
+
+.second-container{
+     width: 600px;
+    height: 700px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    position: relative;
+}
+
+
+.first-div{
+    width: 800px;
+    height: 600px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F2BD62;
+    position: relative;
+}
+
+.cockies-img{
+      width: 500px;
+    height: 600px;
+    position: absolute;
+    left: 50px;
+    bottom: 50px;
+}
+
+.button-div2{
+    width: 130px;
+    height: 100px;
+
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  position: absolute;
+  right: 230px;
+  top: 210px;
+}
+
+.button-div2 h1{
+    margin-left: 10px;
+    margin-top: -7px;
+    font-size: 50px;
+    color: #F2BD62;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button-div2 p{
+     margin-left: 40px;
+    margin-top: 10px;
+    font-size: 20px;
+   color: #F2BD62;
+}
+
+.cookies-text-div{
+     width: 800px;
+     height: 150px;
+     position: absolute;
+     bottom: 0px;
+      border-radius: 40px;
+      display: flex;
+      justify-content: space-around;
+}
+
+.para1{
+    width: 180px;
+    height: 90px;
+    text-align: center;
+    font-weight: 600;
+   font-size: 17px;
+   margin-top: 30px;
+   margin-left: -190px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     padding-top: 20px;
+}
+.cookie-rat{
+    width: 130px;
+    height: 150px;
+    text-align: center;
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     margin-left: -340px;
+     margin-top: 30px;
+}
+
+
+.cookie-rat h1{
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+     margin-top: -5px;
+}
+
+.cookie-icns{
+    width: 170px;
+    height: 100px;
+    margin-left: -290px;
+       margin-top: 30px;
+}
+
+.cookie{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+    display: block;
+}
+
+.cake{
+      width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border-radius: 10px;
+     border: 1px solid black;
+     display: none;
+}
+
+.second-div{
+    width: 400px;
+    height: 600px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #89BEE1;
+    position: relative;
+    display: none;
+}
+
+.second-div h1{
+  padding-left: 50px;
+  padding-top: 50px;
+   font-family: "Sekuya", system-ui;
+     font-size: 40px;
+     letter-spacing: 10px;
+}
+
+.second-div p{
+     padding-left: 50px;
+  padding-top: 0px;
+     font-family: "Manrope", sans-serif;
+     font-size: 25px;
+
+}
+
+.sec-img{
+    width: 300px;
+    height: 340px;
+    margin-left: 40px;
+    margin-top: 90px;
+  
+    
+ 
+}
+
+.chef-img{
+      width: 300px;
+    height: 230px;
+
+      
+}
+
+.third-container{
+      width: 600px;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    
+   
+}
+
+.top-5-picks{
+     width: 600px;
+    height: 500px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #fff;
+    position: absolute;
+    margin-top: -40px;
+    
+}
+
+
+.text5{
+    width: 290px;
+    height: 148px;
+    margin-top: 50px;
+    margin-left: 150px;
+    
+}
+
+.text5 h1{
+     color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+     text-align: center;
+     color: #000;
+}
+.menu-21{
+    width: 500px;
+    height: 250px;
+      border-radius: 40px;
+      margin-left: 50px;
+      
+      
+     
+}
+.menu2{
+    width: 500px;
+    height: 100px;
+    display: flex;
+    margin-top: 30px;
+
+}
+
+.icon{
+    width: 70px;
+    height: 70px;
+}
+
+.pstry{
+     width: 70px;
+    height: 70px;
+}
+
+.txt{
+    width: 15px;
+    height: 30px;
+       font-family: "Manrope", sans-serif;
+       margin-top: 10px;
+       font-weight: 900;
+       font-size: 20px;
+}
+
+.txt2{
+    width: 140px;
+    height: 90px;
+    margin-left: 80px;
+    text-align: center;
+    font-size: larger;
+    align-content: center;
+}
+.price{
+    width: 50px;
+    height: 90px;
+    margin-left: 40px;
+      font-family: "Alfa Slab One", serif;
+     font-size: 20px;
+     margin-top: 10px;
+    text-align: center;
+}
+
+.add{
+    width: 70px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: 10px;
+  background-color: #1F6146;
+  color: #F2BD62;
+}
+
+.add p{
+   font-size: 50px;
+   margin-left: 20px;
+   margin-top: -5px;
+}
+
+
+.menu3{
+    width: 300px;
+    height: 100px;
+    background-color: aliceblue;
+}
+
+
+.everyday-div{
+     width: 350px;
+    height: 500px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #89BEE1;
+    position: relative;
+     right: -543px;
+     top: -90px;
+     display: none;
+  
+}
+
+.everyday-div h1{
+          
+    margin-left: 50px;
+     font-family: "Alfa Slab One", serif;
+     font-size: 50px;
+     padding-top: 60px;
+
+}
+
+.chef-img2{
+      width: 300px;
+    height: 230px;
+    margin-top: -30px;
+    margin-left: -20px;
+}
+.everyday-div p{
+    margin-left: 10px;
+    margin-top: -120px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+    text-align: center;
+    font-weight: 800;
+}
+}
+
+
+@media screen and (min-width: 900px){
+   
+    
+
+
+.main-container{
+     max-width: 1600px;
+    height: 1350px;
+    background-color: #E5E9DE;
+    overflow: hidden;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-div{
+   width: 300px;
+   height: 70px;
+
+}
+
+.logo-div H1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+
+
+.menu-div{
+    width: 600px;
+    height: 70px;
+    display: flex;
+    margin-left: -50px;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 20px;
+    font-size: x-large;
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.button-div1{
+    width: 150px;
+    height: 70px;
+    margin-right: 20px;
+}
+.button-div{
+    width: 90px;
+    height: 70px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  display: block;
+}
+
+.button-div h1{
+    padding-top: 13px;
+    margin-left: 12px;
+    color: yellow;
+}
+
+.hamburg{
+    width: 70px;
+    height: 50px;
+    display: none;
+}
+.ham-img{
+    width: 70px;
+    height: 50px; 
+}
+
+.second-container{
+     width: 900px;
+    height: 700px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    position: relative;
+}
+
+
+.first-div{
+    width: 800px;
+    height: 600px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F2BD62;
+    position: relative;
+}
+
+.cockies-img{
+      width: 500px;
+    height: 600px;
+    position: absolute;
+    left: 50px;
+    bottom: 50px;
+}
+
+.button-div2{
+    width: 130px;
+    height: 100px;
+
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  position: absolute;
+  right: 230px;
+  top: 210px;
+}
+
+.button-div2 h1{
+    margin-left: 10px;
+    margin-top: -7px;
+    font-size: 50px;
+    color: #F2BD62;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button-div2 p{
+     margin-left: 40px;
+    margin-top: 10px;
+    font-size: 20px;
+   color: #F2BD62;
+}
+
+.cookies-text-div{
+     width: 800px;
+     height: 150px;
+     position: absolute;
+     bottom: 0px;
+      border-radius: 40px;
+      display: flex;
+      justify-content: space-around;
+}
+
+.para1{
+    width: 180px;
+    height: 90px;
+    text-align: center;
+    font-weight: 600;
+   font-size: 17px;
+   margin-top: 30px;
+   margin-left: -190px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     padding-top: 20px;
+}
+.cookie-rat{
+    width: 130px;
+    height: 150px;
+    text-align: center;
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     margin-left: -340px;
+     margin-top: 30px;
+}
+
+
+.cookie-rat h1{
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+}
+
+.cookie-icns{
+    width: 170px;
+    height: 100px;
+    margin-left: -290px;
+       margin-top: 30px;
+}
+
+.cookie{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.cake{
+      width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border-radius: 10px;
+     border: 1px solid black;
+     display: none;
+}
+
+.second-div{
+    width: 400px;
+    height: 600px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #89BEE1;
+    position: relative;
+    display: block;
+}
+
+.second-div h1{
+  padding-left: 50px;
+  padding-top: 50px;
+   font-family: "Sekuya", system-ui;
+     font-size: 40px;
+     letter-spacing: 10px;
+}
+
+.second-div p{
+     padding-left: 50px;
+  padding-top: 0px;
+     font-family: "Manrope", sans-serif;
+     font-size: 25px;
+
+}
+
+.sec-img{
+    width: 300px;
+    height: 340px;
+    margin-left: 40px;
+    margin-top: 90px;
+  
+    
+ 
+}
+
+.chef-img{
+      width: 300px;
+    height: 230px;
+
+      
+}
+
+.third-container{
+      width: 900px;
+    height: 500px;
+    margin: auto;
+    display: flex;
+   
+}
+
+.top-5-picks{
+     width: 540px;
+    height: 500px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #fff;
+    position: absolute;
+   
+    margin-top: -40px;
+    
+}
+
+
+.text5{
+    width: 290px;
+    height: 148px;
+    margin-top: 50px;
+    margin-left: 120px;
+    
+}
+
+.text5 h1{
+     color: #000;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+     text-align: center;
+}
+.menu-21{
+    width: 500px;
+    height: 250px;
+      border-radius: 40px;
+      margin-left: 30px;
+      
+     
+}
+.menu2{
+    width: 500px;
+    height: 100px;
+    display: flex;
+    margin-top: 30px;
+
+}
+
+.icon{
+    width: 70px;
+    height: 70px;
+}
+
+.pstry{
+     width: 70px;
+    height: 70px;
+}
+
+.txt{
+    width: 15px;
+    height: 30px;
+       font-family: "Manrope", sans-serif;
+       margin-top: 10px;
+       font-weight: 900;
+       font-size: 20px;
+}
+
+.txt2{
+    width: 140px;
+    height: 90px;
+    margin-left: 80px;
+    text-align: center;
+    font-size: larger;
+    align-content: center;
+}
+.price{
+    width: 50px;
+    height: 90px;
+    margin-left: 40px;
+      font-family: "Alfa Slab One", serif;
+     font-size: 20px;
+     margin-top: 10px;
+    text-align: center;
+}
+
+.add{
+    width: 70px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: 10px;
+  background-color: #1F6146;
+  color: #F2BD62;
+}
+
+.add p{
+   font-size: 50px;
+   margin-left: 20px;
+   margin-top: -5px;
+}
+
+
+.menu3{
+    width: 300px;
+    height: 100px;
+    background-color: aliceblue;
+}
+
+
+.everyday-div{
+     width: 350px;
+    height: 500px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F09357;
+    position: relative;
+     right: -543px;
+     top: -90px;
+     display: block;
+  
+}
+
+.everyday-div h1{
+          
+    margin-left: 50px;
+     font-family: "Alfa Slab One", serif;
+     font-size: 50px;
+     padding-top: 60px;
+
+}
+
+.chef-img2{
+      width: 300px;
+    height: 230px;
+    margin-top: -30px;
+    margin-left: -20px;
+}
+.everyday-div p{
+    margin-left: 10px;
+    margin-top: -120px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+    text-align: center;
+    font-weight: 800;
+}
+}
+
+
+@media screen and (min-width: 1214px) {
+    .parent-div{
+    max-width: 1600px;
+    height: 1200px;
+    margin: auto;
+   overflow: hidden;
+  scroll-behavior: smooth;
+    
+}
+
+.main-container{
+     max-width: 1600px;
+    height: 1200px;
+    background-color: #E5E9DE;
+}
+
+.navbar{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-div{
+   width: 300px;
+   height: 70px;
+
+}
+
+.logo-div H1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+
+
+.menu-div{
+    width: 600px;
+    height: 70px;
+    display: flex;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 30px;
+    font-size: x-large;
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.button-div1{
+    width: 150px;
+    height: 70px;
+    margin-right: 20px;
+}
+.button-div{
+    width: 90px;
+    height: 70px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+}
+
+.button-div h1{
+    padding-top: 13px;
+    margin-left: 12px;
+    color: yellow;
+}
+.hamburg{
+    width: 70px;
+    height: 70px;
+    display: none;
+}
+.ham-img{
+    width: 70px;
+    height: 70px; 
+}
+
+.second-container{
+     width: 1200px;
+    height: 700px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    position: relative;
+}
+
+
+.first-div{
+    width: 800px;
+    height: 600px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #F2BD62;
+    position: relative;
+}
+
+.cockies-img{
+      width: 500px;
+    height: 600px;
+    position: absolute;
+    left: 160px;
+    bottom: 50px;
+}
+
+.button-div2{
+    width: 130px;
+    height: 100px;
+
+    border-radius: 50%;
+    margin-top: -5px;
+  background-color: #1F6146;
+  position: absolute;
+  right: 350px;
+  top: 210px;
+}
+
+.button-div2 h1{
+    margin-left: 10px;
+    margin-top: -7px;
+    font-size: 50px;
+    color: #F2BD62;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.button-div2 p{
+     margin-left: 40px;
+    margin-top: 10px;
+    font-size: 20px;
+   color: #F2BD62;
+}
+
+.cookies-text-div{
+     width: 800px;
+     height: 150px;
+     position: absolute;
+     bottom: 0px;
+      border-radius: 40px;
+      display: flex;
+      justify-content: space-between;
+}
+
+.para1{
+    width: 180px;
+    height: 90px;
+    text-align: center;
+    font-weight: 600;
+   font-size: 17px;
+   margin-top: 30px;
+   margin-left: 10px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     padding-top: 20px;
+}
+.cookie-rat{
+    width: 130px;
+    height: 150px;
+    text-align: center;
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     margin-left: -220px;
+     margin-top: 30px;
+}
+
+
+.cookie-rat h1{
+    color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+}
+
+.cookie-icns{
+    width: 170px;
+    height: 100px;
+    margin-right: 40px;
+       margin-top: 30px;
+       display: flex;
+}
+
+.cookie{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.cake{
+      width: 50px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border-radius: 10px;
+     border: 1px solid black;
+     display: block;
+}
+
+.second-div{
+    width: 400px;
+    height: 400px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #89BEE1;
+    position: relative;
+}
+
+.second-div h1{
+  padding-left: 70px;
+  padding-top: 50px;
+   font-family: "Sekuya", system-ui;
+     font-size: 40px;
+     letter-spacing: 10px;
+}
+
+.second-div p{
+     padding-left: 70px;
+  padding-top: 0px;
+     font-family: "Manrope", sans-serif;
+     font-size: 25px;
+
+}
+
+.sec-img{
+    width: 300px;
+    height: 230px;
+    margin-left: 50px;
+    margin-top: 30px;
+  
+    
+ 
+}
+
+.chef-img{
+      width: 300px;
+    height: 230px;
+
+      
+}
+
+.third-container{
+      width: 1200px;
+    height: 300px;
+    margin: auto;
+    display: flex;
+   
+}
+
+.top-5-picks{
+     width: 800px;
+    height: 300px;
+    margin-left: 0px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #FFFFFF;
+    position: absolute;
+    display: flex;
+    margin-top: -40px;
+}
+
+
+.text5{
+    width: 290px;
+    height: 148px;
+    margin-top: 70px;
+      margin-left: -0px;
+    
+}
+
+.text5 h1{
+     color: #fff;
+     font-family: "Alfa Slab One", serif;
+     font-size: 55px;
+     text-align: center;
+     color: #000;
+   
+}
+.menu-21{
+    width: 500px;
+    height: 250px;
+      border-radius: 40px;
+      margin-left: 5px;
+      margin-top: 30px;
+      
+     
+}
+.menu2{
+    width: 500px;
+    height: 100px;
+    display: flex;
+    margin-top: 10px;
+
+}
+
+.icon{
+    width: 70px;
+    height: 70px;
+}
+
+.pstry{
+     width: 70px;
+    height: 70px;
+}
+
+.txt{
+    width: 15px;
+    height: 30px;
+       font-family: "Manrope", sans-serif;
+       margin-top: 10px;
+       font-weight: 900;
+       font-size: 20px;
+}
+
+.txt2{
+    width: 140px;
+    height: 90px;
+    margin-left: 80px;
+    text-align: center;
+    font-size: larger;
+    align-content: center;
+    display: block;
+}
+.price{
+    width: 50px;
+    height: 90px;
+    margin-left: 40px;
+      font-family: "Alfa Slab One", serif;
+     font-size: 20px;
+     margin-top: 10px;
+    text-align: center;
+}
+
+.add{
+    width: 70px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    margin-top: 10px;
+  background-color: #1F6146;
+  color: #F2BD62;
+}
+
+.add p{
+   font-size: 50px;
+   margin-left: 20px;
+   margin-top: -3px;
+}
+
+
+.menu3{
+    width: 300px;
+    height: 100px;
+    background-color: aliceblue;
+}
+
+
+.everyday-div{
+     width: 400px;
+    height: 500px;
+   margin-left: 5px;
+    margin-top: 50px;
+    border-radius: 40px;
+    background-color: #EE9457;
+    position: relative;
+     right: -805px;
+     top: -280px;
+  
+}
+
+.everyday-div h1{
+          
+    margin-left: 80px;
+     font-family: "Alfa Slab One", serif;
+     font-size: 50px;
+     padding-top: 60px;
+
+}
+
+.chef-img2{
+      width: 300px;
+    height: 230px;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.everyday-div p{
+    margin-left: 10px;
+    margin-top: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: x-large;
+    text-align: center;
+}
+
+}
